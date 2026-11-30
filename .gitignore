@@ -1,0 +1,14 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+.DS_Store
+Thumbs.db
+
+# Large files and trained models
+data/covid_data_raw.csv
+data/covid_random_forest.joblib
+data/covid_xgboost.joblib
+venv/

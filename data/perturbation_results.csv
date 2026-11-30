@@ -1,0 +1,100 @@
+sample,experiment,prediction,spearman_correlation
+0,Ordinary,0,0.9560439560439561
+0,Clinically constrained,0,0.9615384615384615
+1,Ordinary,1,0.989010989010989
+1,Clinically constrained,1,0.989010989010989
+2,Ordinary,0,1.0
+2,Clinically constrained,0,1.0
+3,Ordinary,0,1.0
+3,Clinically constrained,0,0.9945054945054945
+4,Ordinary,0,0.989010989010989
+4,Clinically constrained,0,0.9945054945054945
+5,Ordinary,0,0.9945054945054945
+5,Clinically constrained,0,0.9835164835164836
+6,Ordinary,0,1.0
+6,Clinically constrained,0,0.9945054945054945
+7,Ordinary,0,1.0
+7,Clinically constrained,0,1.0
+8,Ordinary,1,1.0
+8,Clinically constrained,1,0.989010989010989
+9,Ordinary,0,0.9945054945054945
+9,Clinically constrained,0,0.9945054945054945
+10,Ordinary,1,0.9945054945054945
+10,Clinically constrained,1,1.0
+11,Ordinary,0,0.9725274725274725
+11,Clinically constrained,0,0.9780219780219779
+12,Ordinary,0,0.9945054945054945
+12,Clinically constrained,0,0.9780219780219779
+13,Ordinary,1,0.9835164835164836
+13,Clinically constrained,1,0.9725274725274725
+14,Ordinary,1,0.989010989010989
+14,Clinically constrained,1,0.9945054945054945
+15,Ordinary,1,1.0
+15,Clinically constrained,1,1.0
+16,Ordinary,1,0.945054945054945
+16,Clinically constrained,1,1.0
+17,Ordinary,1,0.9945054945054945
+17,Clinically constrained,1,1.0
+18,Ordinary,1,1.0
+18,Clinically constrained,1,0.9945054945054945
+19,Ordinary,1,0.9945054945054945
+19,Clinically constrained,1,0.9945054945054945
+20,Ordinary,1,0.9835164835164836
+20,Clinically constrained,1,0.9835164835164836
+21,Ordinary,0,0.9945054945054945
+21,Clinically constrained,0,1.0
+22,Ordinary,1,0.9945054945054945
+22,Clinically constrained,1,1.0
+23,Ordinary,0,1.0
+23,Clinically constrained,0,0.9945054945054945
+24,Ordinary,1,1.0
+24,Clinically constrained,1,0.989010989010989
+25,Ordinary,0,0.9945054945054945
+25,Clinically constrained,0,1.0
+26,Ordinary,0,0.945054945054945
+26,Clinically constrained,0,0.9065934065934067
+27,Ordinary,1,0.9945054945054945
+27,Clinically constrained,1,0.9945054945054945
+28,Ordinary,0,1.0
+28,Clinically constrained,0,0.9945054945054945
+29,Ordinary,1,0.9945054945054945
+29,Clinically constrained,1,1.0
+30,Ordinary,0,0.967032967032967
+30,Clinically constrained,0,0.989010989010989
+31,Ordinary,1,0.9835164835164836
+31,Clinically constrained,1,0.967032967032967
+32,Ordinary,1,0.9780219780219779
+32,Clinically constrained,1,0.9835164835164836
+33,Ordinary,0,0.9340659340659341
+33,Clinically constrained,0,0.9780219780219779
+34,Ordinary,0,0.9945054945054945
+34,Clinically constrained,0,0.989010989010989
+35,Ordinary,1,0.9615384615384615
+35,Clinically constrained,1,0.989010989010989
+36,Ordinary,0,0.9945054945054945
+36,Clinically constrained,0,0.9945054945054945
+37,Ordinary,0,0.989010989010989
+37,Clinically constrained,0,0.9780219780219779
+38,Ordinary,0,1.0
+38,Clinically constrained,0,0.9945054945054945
+39,Ordinary,1,1.0
+39,Clinically constrained,1,0.9945054945054945
+40,Ordinary,1,0.9945054945054945
+40,Clinically constrained,1,1.0
+41,Ordinary,1,0.9835164835164836
+41,Clinically constrained,1,1.0
+42,Ordinary,1,0.9835164835164836
+42,Clinically constrained,1,0.9835164835164836
+43,Ordinary,1,0.9945054945054945
+43,Clinically constrained,1,1.0
+44,Ordinary,0,0.9945054945054945
+44,Clinically constrained,0,0.9780219780219779
+45,Ordinary,0,1.0
+45,Clinically constrained,0,1.0
+46,Ordinary,1,0.989010989010989
+46,Clinically constrained,1,0.9780219780219779
+47,Ordinary,0,0.9945054945054945
+47,Clinically constrained,0,0.8791208791208791
+48,Ordinary,1,0.9340659340659341
+48,Clinically constrained,1,0.9780219780219779
+49,Ordinary,1,1.0
